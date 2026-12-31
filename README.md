@@ -53,7 +53,7 @@ tb710fu flash        --pkg <固件包目录> --loader xbl_s_devprg_ns.melf --yes
 ## 安装
 
 ```bash
-pip install .        # 需要 Python ≥ 3.9，无第三方依赖
+pip install .        # 需要 Python ≥ 3.10，无第三方依赖
 ```
 
 刷写（`flash`）另外需要：
