@@ -14,25 +14,11 @@ tb710fu plan         --pkg <固件包目录>
 tb710fu flash        --pkg <固件包目录> --loader xbl_s_devprg_ns.melf --yes
 ```
 
-## 这台机器的系统适配对比
+## 系统适配对比
 
-> 详细版：[`docs/compatibility.md`](docs/compatibility.md)（含每步门槛与证据）
+![TB710FU 系统适配对比](docs/compatibility.svg)
 
-| 排名 | 系统 | 版本 / 基座 | 适配度 | 操作复杂度 | 状态 |
-|:---:|---|---|---|:---:|---:|---|
-| 🥇 | **ZUXOS 国行原厂** | 2.5.10.114 · Android 17 (CN) | `██████████` 10 | `▁▁▁▁▁▁▁▁▁▁` 1 | ✅ 官方，一切正常 |
-| 🥈 | **PixelOS** | 17.0-20261201 · topaz · Android 17 | `████████░░` 8 | `████████░░` 8 | ✅ 实测可用 |
-| 🥉 | **UniXNU（macOS 27）** | v18 · macOS 27 bring-up | `███████░░░` 7 | `██████████` 10 | 🟡 子系统已验证，路线搁置 |
-| ❌ | **LMSA ROW 官方包** | 18.5.10.114 · ROW | `░░░░░░░░░░` 0 | `████░░░░░░` 4 | ❌ 红字区域锁，别试 |
-
-```
-适配度  ██████████  10  ZUXOS 国行原厂     难度  █▁▁▁▁▁▁▁▁▁   1  ZUXOS 国行原厂
-        ████████░░   8  PixelOS 17                 ████████░░   8  PixelOS 17
-        ███████░░░   7  UniXNU (macOS 27)          ██████████  10  UniXNU (macOS 27)
-        ░░░░░░░░░░   0  LMSA ROW ✗                 ████░░░░░░   4  LMSA ROW（结果不可用）
-```
-
-一句话：**日常用 ZUXOS；要原生 Android 刷 PixelOS（有门槛，见文档）；想折腾 macOS 看 UniXNU；ROW 包别碰。**
+门槛与证据详见 [`docs/compatibility.md`](docs/compatibility.md)（图由 `scripts/gen_compatibility_svg.py` 生成）
 
 ## 能做什么
 
